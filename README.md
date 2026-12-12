@@ -9,3 +9,7 @@ Stage 0: setup and learning the basics.
 
 ## Tech
 Next.js, TypeScript, Supabase, MapLibre.
+
+## Learning
+
+Step 1 ✅
