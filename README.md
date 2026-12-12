@@ -10,6 +10,11 @@ Stage 0: setup and learning the basics.
 ## Tech
 Next.js, TypeScript, Supabase, MapLibre.
 
+## Website
+
+https://investorshaq.github.io/Hike-LT/
+
 ## Learning
 
 Step 1 ✅
+Step 2 ✅
