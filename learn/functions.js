@@ -56,11 +56,6 @@ console.log(`Found ${lakes.length} lake(s)`)
 console.log(filterByType(places, "firepit"))
 console.log(filterByType(places, "castle"))
 
-function planSentence(activities) {
-    return `Plan: ${activities.join(" → ")}
-    (${activities.length} activities)`
-
-}
 
 console.log(planSentence(["hike", "swim", "campfire"]))
 console.log(planSentence(["hike", "swim"]))
